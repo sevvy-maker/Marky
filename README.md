@@ -8,5 +8,6 @@
  <li> Linux </li>
  <li> Communications </li>
  <li> MS Office </li>
+ <li> Git </li>
 </ul> 
  
